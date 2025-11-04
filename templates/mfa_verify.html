@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verificação MFA</title>
+</head>
+<body>
+    <h1>Verificação de Dois Fatores (MFA)</h1>
+    <p>Digite o código de 6 dígitos do seu aplicativo autenticador.</p>
+
+    {% if erro %}
+        <p style="color: red;">{{ erro }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <div>
+            <label>Código:</label>
+            <input type="text" name="codigo" maxlength="6" autofocus required>
+        </div>
+        <button type="submit">Verificar</button>
+    </form>
+    <br>
+    <a href="{{ url_for('logout') }}">Cancelar (Sair)</a>
+</body>
+</html>

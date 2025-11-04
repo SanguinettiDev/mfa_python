@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro Concluído</title>
+</head>
+<body>
+    <h1>Registro Concluído com Sucesso!</h1>
+    <p>Usuário '<strong>{{ usuario }}</strong>' criado.</p>
+    <p>Para ativar a Autenticação de Dois Fatores (MFA), escaneie o QR Code abaixo com seu aplicativo autenticador (Google Authenticator, Authy, etc.).</p>
+
+    <img src="data:image/png;base64,{{ qr_code }}" alt="QR Code MFA">
+
+    <p>Se você não puder escanear, insira manualmente esta chave no seu app:</p>
+    <p><strong>{{ secret }}</strong></p>
+
+    <br>
+    <a href="{{ url_for('login') }}">Ir para a página de Login</a>
+</body>
+</html>

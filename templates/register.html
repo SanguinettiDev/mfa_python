@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registrar</title>
+</head>
+<body>
+    <h1>Registrar Nova Conta</h1>
+
+    {% if erro %}
+        <p style="color: red;">{{ erro }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <div>
+            <label>Usuário:</label>
+            <input type="text" name="usuario" required>
+        </div>
+        <div>
+            <label>Senha:</label>
+            <input type="password" name="senha" required>
+        </div>
+        <button type="submit">Registrar</button>
+    </form>
+    <br>
+    <a href="{{ url_for('login') }}">Já tem conta? Faça login</a>
+</body>
+</html>

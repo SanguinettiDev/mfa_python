@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1>Dashboard</h1>
+    <h2>Bem-vindo, {{ usuario }}!</h2>
+    <p>Você está autenticado com sucesso usando MFA.</p>
+    <br>
+    <a href="{{ url_for('logout') }}">Sair (Logout)</a>
+</body>
+</html>
